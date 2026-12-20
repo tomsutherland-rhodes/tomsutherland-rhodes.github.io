@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fathom.app",
+      "sha256_cert_fingerprints": ["C0:45:B3:1D:B3:96:89:32:63:2A:02:F2:F5:1B:8F:28:89:5F:34:10:1D:1B:10:86:C4:6D:12:AB:4D:D9:E7:82"]
+    }
+  }
+]
